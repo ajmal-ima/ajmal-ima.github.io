@@ -20,7 +20,7 @@
                     <h2>Contact</h2>
                     <ul class="contact-list">
                         <li><strong>Address:</strong> Kerala, India</li>
-                        <li><strong>Email:</strong> <a href="mailto:ajmal1729@gmail.com">ajmal1729@gmail.com</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:ajmal@mail.instinct.com">ajmal@mail.instinct.com</a></li>
                         <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/ajmal-ima" target="_blank">linkedin.com/in/ajmal-ima</a></li>
                         <li><strong>YouTube:</strong> <a href="https://youtube.com/c/AJMALPHY" target="_blank">AJMALPHY</a></li>
                     </ul>
